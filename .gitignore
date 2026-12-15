@@ -5,3 +5,7 @@ dist/
 *.spec
 .venv/
 venv/
+*.pfx
+*.p12
+signing/
+!icon.ico
